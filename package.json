@@ -2,6 +2,7 @@
   "name": "database-connection",
   "version": "1.0.0",
   "description": "backend connection",
+  "types": "module",
   "keywords": [
     "javascript",
     "backend"
@@ -9,7 +10,13 @@
   "author": "Ujjwal Gupta",
   "type": "commonjs",
   "main": "index.js",
+  "license": "ISC",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prettier": "^3.10.3"
   }
 }
