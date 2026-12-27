@@ -1,3 +1,8 @@
-import express from 'express';
+import mongoose from "mongoose";
+import { DB_NAME } from "./constants";
+import connectDB from "./db/dbindex";
 
-const app = express(); 
+
+
+
+connectDB()
