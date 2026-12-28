@@ -1,1 +1,1 @@
-export const DBNAME = "developerhub";
+export const DB_NAME = "developerhub";
