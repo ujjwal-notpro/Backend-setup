@@ -8,6 +8,7 @@ app.use(cors({ origin: "*" }));
 app.use(express.json({ limit: "50kb" }));
 app.use(express.urlencoded({ extended: true, limit: "50kb" }));
 app.use(express.static("public"));
+
 app.use(cookieParser());
 
 export { app };
